@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About Us — Cyber AI Commune</title>
+<meta name="description" content="Our mission, vision, values and the board of advisors behind Cyber AI Commune.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22><rect width=%2232%22 height=%2232%22 rx=%224%22 fill=%22%230A101E%22/><path d=%22M16 6l9 4v6c0 6-4 9-9 10-5-1-9-4-9-10v-6z%22 stroke=%22%23C8A45A%22 stroke-width=%221.6%22 fill=%22none%22/></svg>">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<canvas id="bg-canvas"></canvas>
+
+
+<header class="site-header">
+  <div class="wrap nav-row">
+    <a href="index.html" class="logo">
+      <svg class="logo-mark" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M16 4l11 5v7c0 7.5-5 11.5-11 13-6-1.5-11-5.5-11-13V9z" stroke="#C8A45A" stroke-width="1.6"/>
+        <circle cx="16" cy="15" r="3.2" stroke="#4FAFA6" stroke-width="1.4"/>
+      </svg>
+      CYBER AI <b>COMMUNE</b>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-label="Toggle menu">MENU</button>
+    <nav class="primary">
+      <a href="index.html">Home</a>
+      <a href="about.html" class="current">About</a>
+      <a href="about.html#board">Board</a>
+      <a href="about.html#values">Values</a>
+      <a href="mailto:membership@cyberaicommune.ai" class="btn btn-primary">Request Membership</a>
+    </nav>
+  </div>
+</header>
+
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track">
+    <span>7 board advisors across financial services, tech, manufacturing &amp; defense</span>
+    <span>25+ years average security leadership on the board</span>
+    <span>closed-door threat intelligence, shared in real time</span>
+    <span>AI governance now shaping every enterprise security roadmap</span>
+    <span>membership by application — the room stays small on purpose</span>
+    <span>7 board advisors across financial services, tech, manufacturing &amp; defense</span>
+    <span>25+ years average security leadership on the board</span>
+    <span>closed-door threat intelligence, shared in real time</span>
+    <span>AI governance now shaping every enterprise security roadmap</span>
+    <span>membership by application — the room stays small on purpose</span>
+  </div>
+</div>
+
+<main>
+
+  <div class="page-header">
+    <div class="wrap">
+      <div class="breadcrumb"><a href="index.html">Home</a> / About</div>
+      <span class="eyebrow">About the Commune</span>
+      <h1 style="margin-top:18px; font-size:clamp(2rem,4vw,3rem);">Built by the people who carry the pager.</h1>
+      <p class="lede" style="margin-top:18px;">Cyber AI Commune exists because the leaders responsible for enterprise security and AI risk rarely have a peer room that's honest, current, and off the record.</p>
+    </div>
+  </div>
+
+  <!-- MISSION / VISION -->
+  <section>
+    <div class="wrap two-col">
+      <div class="brief-card reveal" data-tag="Mission">
+        <h3>Why we exist</h3>
+        <p>To give security and AI leaders a trusted room to share real intelligence — attack patterns, governance gaps, what's actually working — before it reaches a headline or a board deck.</p>
+        <p>We do this through closed-door briefings, a shared incident and threat repository, and an annual convening where the Commune sets the agenda, not vendors.</p>
+      </div>
+      <div class="brief-card reveal" data-tag="Vision">
+        <h3>Where we're headed</h3>
+        <p>A cybersecurity and AI leadership network spanning every region we operate in — where CISOs shape policy and strategy collectively, instead of each rebuilding the same playbook alone.</p>
+        <p>As AI reshapes both attack surface and defense, we intend to be the room where that shift gets debated honestly, ahead of regulation and ahead of the next incident.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- VALUES -->
+  <section id="values" class="tight">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Our Values</span>
+        <h2>What we hold each other to.</h2>
+      </div>
+      <div class="values-grid reveal">
+        <div class="value-cell">
+          <svg class="glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="9"/><path d="M8 12h8M12 8v8"/></svg>
+          <h3>Inclusivity</h3>
+          <p>Every industry and region gets a seat — a bank CISO and a manufacturing CISO face different fires, and both belong in the room.</p>
+        </div>
+        <div class="value-cell">
+          <svg class="glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/></svg>
+          <h3>Integrity</h3>
+          <p>What's shared here stays accurate and off the record. No spin, no vendor pitches disguised as insight.</p>
+        </div>
+        <div class="value-cell">
+          <svg class="glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 2v6M12 16v6M4.9 4.9l4.2 4.2M14.9 14.9l4.2 4.2M2 12h6M16 12h6M4.9 19.1l4.2-4.2M14.9 9.1l4.2-4.2"/></svg>
+          <h3>Empowerment</h3>
+          <p>Members leave with something usable — a contact, a playbook, a policy stance — not just an afternoon of talk.</p>
+        </div>
+        <div class="value-cell">
+          <svg class="glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="7" cy="12" r="3.2"/><circle cx="17" cy="7" r="3.2"/><circle cx="17" cy="17" r="3.2"/><path d="M9.8 10.7l4.6-2.4M9.8 13.3l4.6 2.4"/></svg>
+          <h3>Collaboration</h3>
+          <p>Collective defense beats solo defense. Threat intelligence gets stronger the more of us who share it.</p>
+        </div>
+        <div class="value-cell">
+          <svg class="glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/><path d="M9 12l2 2 4-4"/></svg>
+          <h3>Safety</h3>
+          <p>Both senses: the security we practice professionally, and the psychological safety to admit what went wrong.</p>
+        </div>
+        <div class="value-cell">
+          <svg class="glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 12a8 8 0 0114-5.3M20 12a8 8 0 01-14 5.3M4 6v4h4M20 18v-4h-4"/></svg>
+          <h3>Adaptability</h3>
+          <p>The threat landscape and the AI landscape are both moving targets. Our agenda moves with them, not on a fixed annual cycle.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FULL BOARD -->
+  <section id="board">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Board of Advisors</span>
+        <h2>The leaders steering the Commune.</h2>
+      </div>
+      <div class="board-grid board-full reveal">
+
+        <div class="board-card">
+          <div class="monogram">RR</div>
+          <h3>Rishi Rajpal</h3>
+          <span class="role">Global Vice President · Concentrix</span>
+          <p>20+ years in information security spanning risk management, tooling, compliance and privacy — plus advisory and internal engineering leadership. Recognized among the industry's Top 20 Security Officers; writes and mentors upcoming security talent. Holds a Master's in Information Assurance from Northeastern University.</p>
+        </div>
+
+        <div class="board-card">
+          <div class="monogram">AK</div>
+          <h3>Group Captain Ashok Kumar (Retd.)</h3>
+          <span class="role">IAF Veteran</span>
+          <p>34 years of military service, 25 of them in IT and security, leading large-scale infrastructure protection for the Indian Air Force. Now pursuing cybersecurity research, with deep expertise in crisis management, risk assessment and emerging-tech defense integration.</p>
+        </div>
+
+        <div class="board-card">
+          <div class="monogram">AM</div>
+          <h3>Alok Malik</h3>
+          <span class="role">Global Information Security Leader · GlobalLogic</span>
+          <p>Leads security across teams spanning APAC, EMEA, LATAM and North America from San Francisco. Founding member of the Bay Area CISO community.</p>
+        </div>
+
+        <div class="board-card">
+          <div class="monogram">RA</div>
+          <h3>Ravinder Arora</h3>
+          <span class="role">Global CISO &amp; DPO · Infogain</span>
+          <p>Two decades in information security and data privacy; ranked among India's top 5 most recognized CISOs with 25,000+ LinkedIn followers. Has led security across India, Asia, the Americas, Europe and Canada for organizations including Genpact, HP and IRIS Software. Three-time CISO of the Year.</p>
+        </div>
+
+        <div class="board-card">
+          <div class="monogram">MT</div>
+          <h3>Mansi Thapar</h3>
+          <span class="role">Global Head, Infrastructure &amp; Cybersecurity · Apollo Tyres</span>
+          <p>21 years across SDLC, information security, program management and business excellence — experience that's let her run PMOs positioned to drive real organizational change.</p>
+        </div>
+
+        <div class="board-card">
+          <div class="monogram">RK</div>
+          <h3>Rajesh Kumar</h3>
+          <span class="role">Senior VP &amp; Global CISO · EXL Service</span>
+          <p>25+ years in business technology, stakeholder management and cyber risk. Alumnus of Delhi College of Engineering and ISB; drives cyber, data privacy and business-resiliency programs at EXL.</p>
+        </div>
+
+        <div class="board-card">
+          <div class="monogram">DK</div>
+          <h3>Dhananjay Khanna</h3>
+          <span class="role">CISO &amp; Sr. Vice President · SBI Cards</span>
+          <p>Extensive experience building and leading global and regional cybersecurity and IT programs, currently within financial services.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="tight">
+    <div class="wrap">
+      <div class="callout reveal">
+        <div>
+          <span class="eyebrow">Membership is by application</span>
+          <h2 style="margin-top:14px;">Think you belong in this room?</h2>
+        </div>
+        <div class="actions">
+          <a href="mailto:membership@cyberaicommune.ai" class="btn btn-primary">Request Membership</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a href="index.html" class="logo" style="margin-bottom:14px; display:flex;">
+          <svg class="logo-mark" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M16 4l11 5v7c0 7.5-5 11.5-11 13-6-1.5-11-5.5-11-13V9z" stroke="#C8A45A" stroke-width="1.6"/>
+          </svg>
+          CYBER AI <b>COMMUNE</b>
+        </a>
+        <p style="max-width:280px; font-size:14px;">A private network of security and AI leaders sharing intelligence and shaping resilient AI adoption together.</p>
+      </div>
+      <div>
+        <h4>Navigate</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="about.html#board">Board of Advisors</a></li>
+          <li><a href="about.html#values">Our Values</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Get Involved</h4>
+        <ul>
+          <li><a href="mailto:membership@cyberaicommune.ai">Membership</a></li>
+          <li><a href="mailto:events@cyberaicommune.ai">SPARK 4.0</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:hello@cyberaicommune.ai">hello@cyberaicommune.ai</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Cyber AI Commune. All rights reserved.</span>
+      <span>Concept redesign — local preview</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
